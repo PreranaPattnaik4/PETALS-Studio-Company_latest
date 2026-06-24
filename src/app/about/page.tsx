@@ -122,6 +122,11 @@ const audienceGroups = [
     title: "Dreamers of All Ages",
     desc: "Because imagination belongs to everyone.",
     icon: Stars
+  },
+  {
+    title: "Entrepreneurs",
+    desc: "Turn ideas into brands, stories, products, and creative experiences that inspire audiences and build meaningful ventures.",
+    icon: Rocket
   }
 ];
 
@@ -243,10 +248,10 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Vision & Mission Side-by-Side Section */}
+        {/* Vision, Philosophy & Mission Section */}
         <section className="py-24 bg-rose-pink/5 relative overflow-hidden">
           <div className="container mx-auto px-6 max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
               {/* Vision Card */}
               <motion.div 
                 initial={{ opacity: 0, x: -20 }}
@@ -264,6 +269,33 @@ export default function AboutPage() {
                 <p className="text-2xl md:text-3xl text-foreground font-headline italic leading-relaxed">
                   To build a <span className="text-rose-pink not-italic font-bold">timeless fantasy universe</span> where storytelling, illustration, and imagination come together to inspire generations.
                 </p>
+              </motion.div>
+
+              {/* Philosophy Card */}
+              <motion.div 
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                className="bg-white p-12 md:p-16 rounded-[4rem] border border-rose-pink/10 shadow-xl flex flex-col items-center text-center space-y-10 group hover:shadow-2xl transition-all duration-500"
+              >
+                <div className="w-16 h-16 rounded-3xl bg-rose-pink/10 text-rose-pink flex items-center justify-center group-hover:scale-110 transition-transform">
+                  <Sparkles className="w-8 h-8" />
+                </div>
+                <div className="space-y-6">
+                  <h2 className="font-headline text-5xl">Our Philosophy</h2>
+                  <div className="h-1 w-12 bg-rose-pink mx-auto rounded-full opacity-30" />
+                </div>
+                <div className="text-lg md:text-xl text-muted-foreground font-headline italic leading-relaxed space-y-6">
+                  <p>
+                    At PETALS, every story, illustration, character, and world is connected by a shared creative vision.
+                  </p>
+                  <p>
+                    We believe the most meaningful stories are not simply told—they are experienced.
+                  </p>
+                  <p className="text-rose-pink font-bold text-2xl not-italic">
+                    Like petals blooming one layer at a time, our stories reveal beauty, wonder, emotion, and imagination through every page, every artwork, and every adventure.
+                  </p>
+                </div>
               </motion.div>
 
               {/* Mission Card */}

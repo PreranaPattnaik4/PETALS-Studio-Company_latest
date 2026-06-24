@@ -181,6 +181,7 @@ export function PosterCreator() {
         handleStateChange({ bgImage: optimized });
         toast({ title: "Background Uploaded" });
       } catch (err) {
+        console.error("Image optimization failed:", err);
         toast({ variant: "destructive", title: "Upload Failed" });
       }
     }
@@ -213,6 +214,7 @@ export function PosterCreator() {
         link.click();
       }
     } catch (err) {
+      console.error("Asset download failed:", err);
       toast({ variant: "destructive", title: "Download Failed" });
     } finally {
       setIsExporting(false);

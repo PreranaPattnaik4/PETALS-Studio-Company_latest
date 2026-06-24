@@ -139,18 +139,18 @@ export default function VideosPage() {
       <Navbar />
 
       <main className="relative">
-        {/* Cinematic Background Hero Section - Full Cover Loop Video */}
+        {/* Cinematic Background Hero Section - Full Cover Image */}
         <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
           <div className="absolute inset-0 z-0">
-            <video 
-              autoPlay 
-              loop 
-              muted 
-              playsInline 
-              className="w-full h-full object-cover"
-              src="https://dl.dropboxusercontent.com/scl/fi/e5q2ljsvktv7ezdwu4x6g/_scene_2_816_sec__starlet_appears_visual_starlet_f_fc0bf0b59e.mp4?rlkey=d4af1u96ftmum7xl6sdqc0510&raw=1"
+            <Image 
+              src="https://www.dropbox.com/scl/fi/oh8oi7pcsdb71kev59n7x/11d98071-034a-4a3f-bddd-933653df5453.png?rlkey=iq7pxmswwofqq4vleat4v9qs6&st=bjnhs8e0&raw=1"
+              alt="Video Page Hero Background"
+              fill
+              className="object-cover"
+              priority
+              referrerPolicy="no-referrer"
             />
-            {/* Very minimal overlay for legibility without masking the video */}
+            {/* Very minimal overlay for legibility */}
             <div className="absolute inset-0 bg-black/30" />
           </div>
 
@@ -170,16 +170,16 @@ export default function VideosPage() {
                 transition={{ delay: 0.1 }}
                 className="font-headline text-5xl md:text-7xl lg:text-8xl text-white leading-tight drop-shadow-2xl"
               >
-                Enter a Whimsical World of <br />
-                <span className="italic text-rose-pink">Storybooks and Dreams</span>
+                Stories Woven with <br />
+                <span className="italic text-rose-pink">Stardust</span>
               </motion.h1>
               <motion.p
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.2 }}
-                className="text-xl md:text-2xl text-white/90 font-headline italic leading-relaxed max-w-2xl mx-auto drop-shadow-lg"
+                className="text-xl md:text-2xl text-white/90 font-headline italic leading-relaxed max-w-3xl mx-auto drop-shadow-lg"
               >
-                Discover magical books, enchanting characters, breathtaking artwork, and unforgettable adventures created by PETALS Studio.
+                Experience the stories behind our books through captivating videos that bring PETALS storybooks to life, where enchanting narration, unforgettable characters, and dreamlike fantasy worlds are woven together with wonder, imagination, and stardust.
               </motion.p>
             </div>
 
